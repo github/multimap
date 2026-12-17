@@ -25,7 +25,7 @@
   "devDependencies": {
     "@github/prettier-config": "0.0.6",
     "chai": "^4.3.8",
-    "eslint": "^10.8.0",
+    "eslint": "^10.16.0",
     "eslint-plugin-github": "^6.1.1",
     "mocha": "^11.7.6",
     "serialize-javascript": "^7.0.5",
@@ -34,7 +34,9 @@
   "overrides": {
     "mocha": {
       "js-yaml": "^5.2.2",
-      "serialize-javascript": "^7.0.5"
+      "serialize-javascript": "^7.0.5",
+      "minimatch": "^11.0.8",
+      "glob": "^15.0.3"
     },
     "brace-expansion@1": "^1.1.18"
   }
