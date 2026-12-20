@@ -34,7 +34,7 @@ map.size // => 1
 
 - `get(key)` - Retrieve the Set of values stored under a key or the empty Set if the key does not exist.
 - `set(key, value)` - Add a value to the key's set without removing previous values. Returns the map so `set` can be chained.
-- `has(key)` - Returns true if a value is stored under the key.
+- `has(key)` - Returns true if the key exists.
 - `delete(key)` - Remove key and all of key's values. Returns true if the key existed.
 - `delete(key, value)` - Remove a value from the key's set. Returns true if the key and value existed.
 - `drain(value)` - Remove a value from all keys that reference it. Returns an array of keys removed.
